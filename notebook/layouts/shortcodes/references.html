@@ -4,7 +4,7 @@
 <h2 id="references">References</h2>
 <ol class="references">
 {{- range $key := . }}
-  {{- $e := index $.Site.Data.bibliography $key }}
+  {{- $e := index hugo.Data.bibliography $key }}
   {{- if $e }}
   <li id="ref-{{ $key }}">
   {{- if eq $e.type "inproceedings" -}}

@@ -7,7 +7,7 @@
   {{- $key := . -}}
   {{- if not (in $cited $key) -}}
     {{- $cited = $cited | append $key -}}
-    {{- if not (index $.Site.Data.bibliography $key) -}}
+    {{- if not (index hugo.Data.bibliography $key) -}}
       {{- warnf "cite: no bibliography entry for key %q (page %q)" $key $.Page.Path -}}
     {{- end -}}
   {{- end -}}
